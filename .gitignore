@@ -1,0 +1,6 @@
+muse-usage.jsonl
+transcripts.tar.gz
+*.tar.gz
+node_modules/
+out/
+.DS_Store
